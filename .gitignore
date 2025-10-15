@@ -1,0 +1,7 @@
+# Arquivos compilados do Go
+*.exe
+*.exe~
+portal-loja
+
+# Arquivos de sistema
+.DS_Store
